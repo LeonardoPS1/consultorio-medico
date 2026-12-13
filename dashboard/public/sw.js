@@ -4,7 +4,7 @@
 // autenticado (API, navegación, RSC). Nada con datos de pacientes se guarda
 // en Cache Storage: el mismo dispositivo puede ser usado por otra persona.
 // Offline: fallback a página offline.html
-// __SW_BUILD__: v6eab4849
+// __SW_BUILD__: vbb81bf4a
 
 importScripts('/sw-version.js');
 
